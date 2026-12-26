@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safe-file-dedupe"
+version = "1.0.0"
+description = "Read-only local duplicate file finder with SHA-256 and hardlink awareness"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Yao"}]
+keywords = ["duplicate", "file", "sha256", "cli", "filesystem"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+safe-file-dedupe = "safe_file_dedupe:main"
+
+[tool.setuptools]
+py-modules = ["safe_file_dedupe"]
